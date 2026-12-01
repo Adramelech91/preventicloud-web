@@ -1,4 +1,4 @@
-const CACHE='preventicloud-v26-runtime';
+const CACHE='preventicloud-v280-runtime';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
 self.addEventListener('fetch',event=>{
