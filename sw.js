@@ -1,4 +1,4 @@
-const CACHE='preventicloud-v2100-runtime';
+const CACHE='preventicloud-v2110-runtime';
 const SHELL=new URL('./',self.registration.scope).href;
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
